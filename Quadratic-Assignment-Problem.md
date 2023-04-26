@@ -61,3 +61,4 @@ $$M_{ik} = \sum\limits_{j,l \in V} f_{ij} d_{kl}$$
 
 # 参考文献
 1. 「2次割り当て問題」. Opt (2023 Jan 29). (https://scmopt.github.io/opt100/34qap.html)
+2. 「2次割り当て問題」. Nuorium Optimizer. (https://www.msi.co.jp/solution/nuopt/docs/examples/html/02-14-00.html)
