@@ -12,3 +12,18 @@ $n$ 個の施設があり, それを $n$ 箇所の地点に設置することを
 順列 $\pi$ は施設 $i$ を地点 $\pi(j)$ に配置することを表す.
 
 # 定式化
+施設 $i$ が地点 $k$ に配置されるときに $1$ ,それ以外の時に $0$ となる $0 - 1$ 変数 $x_{ik}$ を用いると, 2次割り当て問題は以下のように定式化できる.
+```math
+\begin{align}
+  \text{minimize} & \sum\limits_{i, j \in V} \sum\limits_{k, l \in V} f_{ij} d_{kl} x_{ij} x_{kl} \\
+  \text{s.t.} & \sum\limits_{i \in V} x_{i_k} = 1 & \forall k \in V \\
+   & \sum\limits_{k \in V} x_{ik} = 1 & \forall i \in V \\
+   & x_{ik} \in \{ 0, 1 \} & \forall i, k \in V
+\end{align}
+```
+市販の数理最適化ソルバーは, 通常上のような(下に凸でない)2次元の関数を含んだ最適化問題には対応していなかったが,最近ではGurobiがこれに対応した開放を取り入れた.  
+小規模では疎な行列の問題例なら, 比較的短時間で解ける場合もある.  
+整数線形最適化に帰着させるためには, 様々な方法が提案されているが, 下記では2種の方法を記載する.
+
+# 参考文献
+1. 「2次割り当て問題」. Opt (2023 Jan 29). (https://scmopt.github.io/opt100/34qap.html)
